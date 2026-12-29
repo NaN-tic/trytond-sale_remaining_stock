@@ -51,3 +51,12 @@ class PartyRemainingStock(ModelSQL, CompanyValueMixin):
     @classmethod
     def default_remaining_stock(cls):
         return 'create_shipment'
+
+    def get_rec_name(self, name):
+        if self.party:
+            return self.party.rec_name
+        return super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('party.rec_name', *clause[1:])]
