@@ -137,3 +137,51 @@ msgstr "Crea albarà"
 msgctxt "selection:sale.sale,remaining_stock:"
 msgid "Manual"
 msgstr "Manual"
+
+msgctxt "field:party.party,remaining_stocks:"
+msgid "Remaining Stocks"
+msgstr "Existències restants"
+
+msgctxt "field:party.remaining.stock,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.remaining.stock,party:"
+msgid "Party"
+msgstr "Tercer"
+
+msgctxt "field:sale.configuration.remaining.stock,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "help:party.party,remaining_stock:"
+msgid "Allow create new pending shipments to delivey"
+msgstr "Permet crear nous albarans pendents de lliurament"
+
+msgctxt "help:party.remaining.stock,remaining_stock:"
+msgid "Allow create new pending shipments to delivey"
+msgstr "Permet crear nous albarans pendents de lliurament"
+
+msgctxt "help:sale.configuration,remaining_stock:"
+msgid "Allow create new pending shipments to delivey"
+msgstr "Permet crear nous albarans pendents de lliurament"
+
+msgctxt "help:sale.configuration.remaining.stock,remaining_stock:"
+msgid "Allow create new pending shipments to delivey"
+msgstr "Permet crear nous albarans pendents de lliurament"
+
+msgctxt "help:sale.sale,remaining_stock:"
+msgid "Allow create new pending shipments to delivey"
+msgstr "Permet crear nous albarans pendents de lliurament"
+
+msgctxt "model:party.remaining.stock,string:"
+msgid "Party Remaining Stock"
+msgstr "Estoc restant del tercer"
+
+msgctxt "model:sale.configuration.remaining.stock,string:"
+msgid "Sale Configuration Remaining Stock"
+msgstr "Configuració de vendes - Estoc restant"
+
+msgctxt "selection:sale.configuration,remaining_stock:"
+msgid "Create Shipment"
+msgstr "Crea un albarà"
