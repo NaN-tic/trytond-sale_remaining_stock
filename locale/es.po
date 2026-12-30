@@ -137,3 +137,51 @@ msgstr "Crear albaranes"
 msgctxt "selection:sale.sale,remaining_stock:"
 msgid "Manual"
 msgstr "Manual"
+
+msgctxt "field:party.party,remaining_stocks:"
+msgid "Remaining Stocks"
+msgstr "Existencias restantes"
+
+msgctxt "field:party.remaining.stock,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.remaining.stock,party:"
+msgid "Party"
+msgstr "Tercero"
+
+msgctxt "field:sale.configuration.remaining.stock,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "help:party.party,remaining_stock:"
+msgid "Allow create new pending shipments to delivery"
+msgstr "Permitir crear nuevos albaranes pendientes de entrega"
+
+msgctxt "help:party.remaining.stock,remaining_stock:"
+msgid "Allow create new pending shipments to delivery"
+msgstr "Permitir crear nuevos albaranes pendientes de entrega"
+
+msgctxt "help:sale.configuration,remaining_stock:"
+msgid "Allow create new pending shipments to delivery"
+msgstr "Permitir crear nuevos albaranes pendientes de entrega"
+
+msgctxt "help:sale.configuration.remaining.stock,remaining_stock:"
+msgid "Allow create new pending shipments to delivery"
+msgstr "Permitir crear nuevos albaranes pendientes de entrega"
+
+msgctxt "help:sale.sale,remaining_stock:"
+msgid "Allow create new pending shipments to delivery"
+msgstr "Permitir crear nuevos albaranes pendientes de entrega"
+
+msgctxt "model:party.remaining.stock,string:"
+msgid "Party Remaining Stock"
+msgstr "Existencias restantes del tercero"
+
+msgctxt "model:sale.configuration.remaining.stock,string:"
+msgid "Sale Configuration Remaining Stock"
+msgstr "Configuración de ventas - Existencias restantes"
+
+msgctxt "selection:sale.configuration,remaining_stock:"
+msgid "Allow create new pending shipments to delivery"
+msgstr "Permitir crear nuevos albaranes pendientes de entrega"
